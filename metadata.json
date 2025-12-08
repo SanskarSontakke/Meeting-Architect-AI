@@ -1,0 +1,5 @@
+{
+  "name": "Meeting Architect AI",
+  "description": "Upload documents to automatically generate structured meeting agendas with stakeholder analysis and timelines, featuring an AI chatbot assistant.",
+  "requestFramePermissions": []
+}
