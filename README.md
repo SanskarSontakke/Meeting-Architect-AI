@@ -28,8 +28,8 @@ Before you begin, ensure you have the following installed:
 
 1.  Clone the repository:
     ```bash
-    git clone <repository-url>
-    cd meeting-architect-ai
+    git clone https://github.com/SanskarSontakke/Meeting-Architect-AI.git
+    cd Meeting-Architect-AI
     ```
 
 2.  Install dependencies:
@@ -43,7 +43,7 @@ Before you begin, ensure you have the following installed:
 2.  Add your Gemini API key to the file:
 
     ```env
-    GEMINI_API_KEY=your_api_key_here
+    API_KEY=your_api_key_here
     ```
 
 ## Usage
